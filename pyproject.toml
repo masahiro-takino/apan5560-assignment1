@@ -1,0 +1,15 @@
+[project]
+name = "apan5560-assignment1"
+version = "0.1.0"
+description = "APANPS5560 Assignment 1 FastAPI spaCy word embedding API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "spacy",
+    "pydantic",
+]
+
+[tool.uv]
+package = false
